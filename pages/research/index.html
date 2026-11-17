@@ -21,7 +21,9 @@
     "@id": "https://emmaleonhart.com/research/#page",
     "url": "https://emmaleonhart.com/research/",
     "name": "Emma Leonhart's research",
-    "about": { "@id": "https://emmaleonhart.com/#person" },
+    "about": {
+      "@id": "https://emmaleonhart.com/#person"
+    },
     "mainEntity": {
       "@type": "ItemList",
       "itemListElement": [
@@ -29,19 +31,14 @@
           "@type": "ListItem",
           "position": 1,
           "item": {
-            "@type": "SoftwareSourceCode",
-            "name": "Sutra",
-            "description": "A geometrically compiled language where logical operations over vector spaces are resolved at compile time into matrix multiplications.",
-            "url": "https://sutra.topazcomputing.com",
-            "codeRepository": "https://github.com/EmmaLeonhart/Sutra",
-            "author": { "@id": "https://emmaleonhart.com/#person" },
-            "subjectOf": {
-              "@type": "ScholarlyArticle",
-              "name": "Sutra: Tensor-Op RNNs as a Compilation Target for Vector Symbolic Architectures",
-              "url": "https://arxiv.org/abs/2605.20919",
-              "identifier": "arXiv:2605.20919",
-              "datePublished": "2026-05-20",
-              "author": { "@id": "https://emmaleonhart.com/#person" }
+            "@type": "ScholarlyArticle",
+            "name": "The Reservoir Attention Network: Cross-Pass State in Pretrained Transformers via Content-Addressable Reservoir Injection",
+            "url": "https://arxiv.org/abs/2606.15678",
+            "identifier": "arXiv:2606.15678",
+            "sameAs": "https://doi.org/10.48550/arXiv.2606.15678",
+            "datePublished": "2026-06-14",
+            "author": {
+              "@id": "https://emmaleonhart.com/#person"
             }
           }
         },
@@ -50,16 +47,57 @@
           "position": 2,
           "item": {
             "@type": "ScholarlyArticle",
-            "name": "Latent Space Cartography Applied to Wikidata",
-            "description": "Relational displacement analysis on frozen text-embedding models, using Wikidata triples as probes.",
-            "url": "https://www.clawrxiv.io/abs/2604.00648",
-            "identifier": "clawRxiv 2604.00648",
-            "author": { "@id": "https://emmaleonhart.com/#person" }
+            "name": "Sutra: Tensor-Op RNNs as a Compilation Target for Vector Symbolic Architectures",
+            "url": "https://arxiv.org/abs/2605.20919",
+            "identifier": "arXiv:2605.20919",
+            "datePublished": "2026-05-20",
+            "author": {
+              "@id": "https://emmaleonhart.com/#person"
+            },
+            "sameAs": "https://doi.org/10.48550/arXiv.2605.20919",
+            "about": {
+              "@type": "SoftwareSourceCode",
+              "name": "Sutra",
+              "description": "A geometrically compiled language where logical operations over vector spaces are resolved at compile time into matrix multiplications.",
+              "url": "https://sutra.topazcomputing.com",
+              "codeRepository": "https://github.com/EmmaLeonhart/Sutra",
+              "author": {
+                "@id": "https://emmaleonhart.com/#person"
+              }
+            }
           }
         },
         {
           "@type": "ListItem",
           "position": 3,
+          "item": {
+            "@type": "ScholarlyArticle",
+            "name": "A Silent Diacritic-Collapse Regression in the Ollama Runtime (mxbai-embed-large), Surfaced by Latent Space Cartography of Wikidata",
+            "url": "https://doi.org/10.5281/zenodo.21960278",
+            "identifier": "doi:10.5281/zenodo.21960278",
+            "datePublished": "2026",
+            "author": {
+              "@id": "https://emmaleonhart.com/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "ScholarlyArticle",
+            "name": "Latent Space Cartography Applied to Wikidata",
+            "description": "Relational displacement analysis on frozen text-embedding models, using Wikidata triples as probes.",
+            "url": "https://www.clawrxiv.io/abs/2604.00648",
+            "identifier": "clawRxiv 2604.00648",
+            "author": {
+              "@id": "https://emmaleonhart.com/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
           "item": {
             "@type": "SoftwareSourceCode",
             "name": "Loka",
@@ -67,21 +105,26 @@
             "url": "https://loka.emmaleonhart.com",
             "codeRepository": "https://github.com/EmmaLeonhart/Loka",
             "programmingLanguage": "Rust",
-            "author": { "@id": "https://emmaleonhart.com/#person" }
+            "author": {
+              "@id": "https://emmaleonhart.com/#person"
+            }
           }
         },
         {
           "@type": "ListItem",
-          "position": 4,
+          "position": 6,
           "item": {
             "@type": "CreativeWork",
             "name": "Redemption-Realignment",
             "description": "AI safety research on whether redemption-narrative steering moves emergently misaligned LLMs back toward alignment.",
             "url": "https://alignment.emmaleonhart.com",
-            "author": { "@id": "https://emmaleonhart.com/#person" }
+            "author": {
+              "@id": "https://emmaleonhart.com/#person"
+            }
           }
         }
-      ]
+      ],
+      "numberOfItems": 6
     }
   }
   </script>
@@ -286,7 +329,7 @@
     <header class="hero">
       <span class="eyebrow">Research</span>
       <h1>Research, <span class="serif">in order</span></h1>
-      <p class="lede">The work, ranked roughly by how much it matters and how far along it is. Each one links to the best version available today &mdash; a project site or a preprint &mdash; and will move to arXiv as papers are accepted.</p>
+      <p class="lede">My papers first, matching my <a href="https://scholar.google.com/citations?user=kiJ9hGYAAAAJ">Google Scholar</a> profile, newest first. Then the research projects behind them, each linked to its project site and code.</p>
     </header>
 
     <div class="grid">
@@ -294,18 +337,45 @@
       <article class="item">
         <span class="i-rank">01</span>
         <div class="i-head">
-          <span class="i-title">Sutra</span>
-          <span class="i-kind">Language &middot; NeurIPS 2026 track</span>
+          <span class="i-title">The Reservoir Attention Network: Cross-Pass State in Pretrained Transformers via Content-Addressable Reservoir Injection</span>
+          <span class="i-kind">Paper &middot; arXiv 2606.15678 &middot; June 2026</span>
         </div>
-        <p class="i-desc">A geometrically compiled language where logical operations over vector spaces are resolved <strong>at compile time</strong> into matrix multiplications. Branches become continuous weighted blends, loops become geometric rotations, and a whole program collapses to straight-line tensor work &mdash; GPU-native and differentiable by construction. The language paper and its NeurIPS&nbsp;2026 supplementary are published alongside the project.</p>
+        <p class="i-desc">A fixed, randomly initialized reservoir injected into the mid-layer attention of a pretrained transformer, so the model carries state <strong>across separate forward passes</strong>. The reservoir is left untrained on purpose, to test whether untrained recurrent dynamics alone can carry usable cross-pass state. Experiments run from GPT-2 (124M, 355M) to Qwen2.5 (0.5B, 1.5B) on a single consumer GPU.</p>
         <div class="i-links">
-          <a class="primary" href="https://sutra.topazcomputing.com">sutra.topazcomputing.com</a>
-          <a href="https://github.com/EmmaLeonhart/Sutra">GitHub</a>
+          <a class="primary" href="https://arxiv.org/abs/2606.15678">arXiv</a>
+          <a href="https://reservoir.emmaleonhart.com">reservoir.emmaleonhart.com</a>
         </div>
       </article>
 
       <article class="item">
         <span class="i-rank">02</span>
+        <div class="i-head">
+          <span class="i-title">Sutra: Tensor-Op RNNs as a Compilation Target for Vector Symbolic Architectures</span>
+          <span class="i-kind">Paper &middot; arXiv 2605.20919 &middot; May 2026</span>
+        </div>
+        <p class="i-desc">A geometrically compiled language where logical operations over vector spaces are resolved <strong>at compile time</strong> into matrix multiplications. Branches become continuous weighted blends, loops become geometric rotations, and a whole program collapses to straight-line tensor work &mdash; GPU-native and differentiable by construction. The language paper and its NeurIPS&nbsp;2026 supplementary are published alongside the project.</p>
+        <div class="i-links">
+          <a class="primary" href="https://arxiv.org/abs/2605.20919">arXiv</a>
+          <a href="https://sutra.topazcomputing.com">sutra.topazcomputing.com</a>
+          <a href="https://github.com/EmmaLeonhart/Sutra">GitHub</a>
+        </div>
+      </article>
+
+      <article class="item">
+        <span class="i-rank">03</span>
+        <div class="i-head">
+          <span class="i-title">A Silent Diacritic-Collapse Regression in the Ollama Runtime (mxbai-embed-large), Surfaced by Latent Space Cartography of Wikidata</span>
+          <span class="i-kind">Paper &middot; Zenodo &middot; 2026</span>
+        </div>
+        <p class="i-desc">On every Ollama release from v0.14.0 onward, diacritic-bearing input to mxbai-embed-large collapses into one <code>[UNK]</code>-dominated region: unrelated words such as &ldquo;Hokkaid&#333;&rdquo; and &ldquo;&Eacute;ire&rdquo; come back as <strong>byte-identical vectors</strong>, giving 969,622 cross-entity pairs at cosine &ge; 0.95 in a 100,113-embedding Wikidata corpus. The failure is silent and invisible to standard benchmarks.</p>
+        <div class="i-links">
+          <a class="primary" href="https://doi.org/10.5281/zenodo.21960278">Zenodo</a>
+          <a href="https://latent-space.emmaleonhart.com">latent-space.emmaleonhart.com</a>
+        </div>
+      </article>
+
+      <article class="item">
+        <span class="i-rank">04</span>
         <div class="i-head">
           <span class="i-title">Latent Space Cartography Applied to Wikidata</span>
           <span class="i-kind">Paper &middot; Claw4S 2026</span>
@@ -319,7 +389,7 @@
       </article>
 
       <article class="item">
-        <span class="i-rank">03</span>
+        <span class="i-rank">05</span>
         <div class="i-head">
           <span class="i-title">Loka</span>
           <span class="i-kind">Systems &middot; Rust</span>
@@ -332,7 +402,7 @@
       </article>
 
       <article class="item">
-        <span class="i-rank">04</span>
+        <span class="i-rank">06</span>
         <div class="i-head">
           <span class="i-title">Redemption-Realignment</span>
           <span class="i-kind">Research &middot; AI safety</span>
@@ -347,7 +417,7 @@
     </div>
 
     <div class="note">
-      Links point at the best home each piece has today &mdash; a project site or the Claw preprint server &mdash; and move to arXiv / Google Scholar as papers are accepted (a scheduled job checks monthly). Notes and essays also go up on <a href="https://www.lesswrong.com/users/emma-leonhart">LessWrong</a>; everything else is under <a href="https://github.com/EmmaLeonhart">github.com/EmmaLeonhart</a>.
+      Papers 01&ndash;03 are the ones on <a href="https://scholar.google.com/citations?user=kiJ9hGYAAAAJ">Google Scholar</a>; the Latent Space Cartography paper is on the Claw preprint server. Notes and essays also go up on <a href="https://www.lesswrong.com/users/emma-leonhart">LessWrong</a>; everything else is under <a href="https://github.com/EmmaLeonhart">github.com/EmmaLeonhart</a>.
     </div>
 
     <div class="sig">emmaleonhart.com/research</div>
