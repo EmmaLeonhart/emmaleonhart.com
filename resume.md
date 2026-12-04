@@ -9,8 +9,7 @@ contact@emmaleonhart.com
 
 Self-taught deep-tech founder building **Topaz Computing**: context management for people running a
 staff team of AI agents, an ERP for agents rather than for humans. Planning, records and issue
-tracking fused into one structured workspace the agents work from, delivered as a hosted box running
-persistent agents against your own repositories. Published the Sutra language
+tracking fused into one structured workspace the agents work from. Published the Sutra language
 ([arXiv:2605.20919](https://arxiv.org/abs/2605.20919)) and a working neural-computer OS prototype,
 solo, in roughly three months. Built without a PhD or a lab, on the strength of the work.
 

@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm Emma, a self-taught deep-tech founder building **[Topaz](https://topazcomputing.com)**: context management for people running a staff team of AI agents. It is an ERP for agents rather than for humans, planning and records and issue tracking fused into one structured workspace the agents work from instead of a chat window, delivered as a hosted box running persistent agents against your own repositories. I built this without a PhD or a lab, on the strength of the work ([the founder story is here](https://topazcomputing.com/story)).
+I'm Emma, a self-taught deep-tech founder building **[Topaz](https://topazcomputing.com)**: context management for people running a staff team of AI agents. It is an ERP for agents rather than for humans, planning and records and issue tracking fused into one structured workspace the agents work from instead of a chat window. I built this without a PhD or a lab, on the strength of the work ([the founder story is here](https://topazcomputing.com/story)).
 
 ### What I'm working on
 
