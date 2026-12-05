@@ -86,38 +86,7 @@ pages/
 - `github_bio/readme.md` — **first-class: the canonical source of Emma's GitHub *profile* README.** It is NOT just a doc — it becomes the entire README of the `EmmaLeonhart/EmmaLeonhart` profile repo (the bio shown on her GitHub profile). **Sync is pull-based and token-free:** the profile repo's own `.github/workflows/sync-from-website.yml` checks this repo out and copies `github_bio/readme.md` over its `README.md` daily (06:00 UTC cron) + on manual dispatch, committing with its built-in `GITHUB_TOKEN`. No PAT, no secret here. It pulls from this repo's **`main`** branch. **Edit the profile bio HERE — never directly on the profile repo; the daily sync overwrites the whole README.** The sync changes only on the daily cadence (no push trigger across repos — that would need a cross-repo PAT, which we deliberately avoid). A push *from* this repo to the profile repo is impossible without such a PAT, which is why the old `sync-profile-readme.yml` (marker-based, `PROFILE_README_TOKEN`) was deleted as a permanently-failing redundancy on 2026-05-18. Treat this file with the same care as `resume.md` — it is a public-facing source of truth.
 - `scripts/build_sitemap.py` — writes `pages/sitemap.xml` (every `pages/**/index.html` except noindex pages and `_` folders, plus `resume.html`) and `pages/robots.txt` pointing at it. Run `py scripts/build_sitemap.py` after adding or removing a page, and commit both files.
 - `prototype/` — data and scripts that feed the embeddings viewer.
-- `repos/` — git submodules pointing at the sister projects featured on this site, per `.gitmodules`: `loka`, `querykey`, `alignment`, `latent-space-cartography`, `vibecoding-tutorial`, `cleanvibe`, `reservoir` (repo `reservoiragent`) and `links`. **Not part of the GitHub Pages deploy** — Pages only serves `pages/`. These live here so that cross-project work (resume sync, scrubbing stale names, copy-checking, paper citations) can happen against real source trees instead of one-off shallow clones in a temp dir. **Yantra and Sutra are no longer vendored here (2026-06-08):** Sutra is moving off the personal brand, and Yantra now lives as a sibling submodule of this site under the `life-planning` repo (`external/Yantra`), so Yantra can operate on the website (its first recursive-self-improvement target). The OS (Yantra, briefly mislabeled "Topaz OS") is **no longer featured on this personal site at all** (removed 2026-06-19, Emma: "Topaz OS is not a thing to include there"). The site now features the **Topaz Computing company** card and mission instead (links to topazcomputing.com); the project list, research page, resume, and bio no longer reference the OS.
-- `redirects/` — git submodules for the six Sutra/Yantra domain-redirect repos
-  (`sutra.emmaleonhart.com`, `sutra.noldor.tech`, `sutra.yantraos.org`,
-  `sutradb.org`, `sutralang.dev`, `yantra.emmaleonhart.com`). Added 2026-06-19 to
-  keep the personal-brand domain redirects vendored alongside the site for
-  coherent cross-linking. Tiny CNAME + `index.html` redirect stubs; **not part of
-  the GitHub Pages deploy** (Pages serves only `pages/`).
-
-## Working in `repos/` submodules
-The sister projects are real GitHub repos with push access. When the site pulls a fact from one of them (a project description, a paper title, a release tag) and that fact is wrong upstream, fix it **at the source**:
-
-```bash
-# 1. Move into the submodule and get on its default branch (main for the
-#    current set; confirm with `git remote show origin`).
-cd repos/<name>
-git checkout main
-git pull --ff-only
-
-# 2. Edit, commit, push directly to the sister repo's default branch.
-git add -- <files>
-git commit -m "<why this change matters>"
-git push origin main
-
-# 3. Optionally bump the submodule pointer in emmaleonhart.com if a specific
-#    revision matters for cross-referencing. For most edits this is unnecessary
-#    — Pages doesn't render anything from repos/, so a stale pointer is harmless.
-cd ../..
-git add repos/<name>
-git commit -m "Bump <name> submodule pointer to <SHA-or-tag>"
-```
-
-**Pointer freshness is automated.** `.github/workflows/submodule-bump.yml` runs daily (06:40 UTC) + on `workflow_dispatch`: it resolves each submodule's own remote default branch and re-points the gitlink to that branch's HEAD, syncing nested gitlinks (e.g. `alignment/external/model-organisms-for-EM`) recursively. So you normally do NOT need to hand-bump pointers — and a stray uncommitted nested-submodule edit should be discarded, not committed, because the automation (and each sister repo's own CI) is the channel for advancing them. Only hand-bump when a *specific* revision must be pinned for cross-referencing before the next daily run.
+- **No vendored repos (2026-12-04, Emma: "Remove all of the vendored repos").** The `repos/` and `redirects/` submodules (loka, querykey, alignment, latent-space-cartography, vibecoding-tutorial, cleanvibe, reservoir, links; six Sutra/Yantra redirect stubs) were removed. For cross-project edits, clone the sister repo into a scratch folder (`gh repo clone EmmaLeonhart/<name>`), edit, commit and push there. `scripts/apply_identity_loka.py` still expects a `repos/loka` checkout: clone loka there first if it is ever needed. `.github/workflows/submodule-bump.yml` now has nothing to bump.
 
 `credential.helper=manager` holds push creds for the sister repos. The `gh` CLI **is** authenticated (account `immanuelle-leonhart`, scopes `gist, read:org, repo, workflow`) and can create repos / enable Pages / drive the API for the `EmmaLeonhart` repos (verified 2026-06-01 when it created `EmmaLeonhart/links`). Note: the auto-mode classifier may still block *creating a public repo* until the user explicitly authorizes public visibility. `latent-space-cartography` has a purged LFS history; clone it last and avoid `git lfs pull` unless you actually need the dataset.
 

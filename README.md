@@ -38,7 +38,7 @@ npm install
 npx tsc
 ```
 
-The `pages/` directory is served by GitHub Pages. `repos/` holds submodules pointing at the sister projects (loka, querykey, alignment, latent-space-cartography, vibecoding-tutorial, cleanvibe, reservoir, links) so cross-project edits can land directly on those repos, and `redirects/` holds the six Sutra/Yantra domain-redirect stubs; neither is part of the Pages deploy. See `CLAUDE.md` for the edit-in-submodule workflow.
+The `pages/` directory is served by GitHub Pages. The sister projects (loka, querykey, alignment, and the rest) live in their own repos; they are no longer vendored here as submodules (removed 2026-12-04).
 
 ## Building the resume
 
