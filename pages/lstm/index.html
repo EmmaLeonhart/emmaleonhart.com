@@ -31,16 +31,16 @@
     .main-layout { display: flex; gap: 14px; align-items: flex-start; }
     .panel-left { flex: 0 0 200px; background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px; padding: 14px; }
     .panel-right { flex: 1; min-width: 0; background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px; padding: 14px; max-height: 500px; overflow-y: auto; }
-    .section-label { font-size: 0.65rem; color: var(--text-faint); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 8px; }
+    .section-label { font-size: 0.65rem; color: var(--text-mute); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 8px; }
     .slider-row { display: flex; align-items: center; gap: 6px; margin-bottom: 8px; }
-    .slider-label { font-family: var(--mono); font-size: 0.78rem; color: var(--text); min-width: 34px; }
-    .slider-val { font-family: var(--mono); font-size: 0.78rem; width: 40px; text-align: right; color: #34d399; }
+    .slider-label { font-family: var(--sans); font-size: 0.88rem; color: var(--text); min-width: 34px; }
+    .slider-val { font-family: var(--sans); font-size: 0.88rem; width: 40px; text-align: right; color: #34d399; }
     input[type="range"] { flex: 1; accent-color: var(--accent); height: 4px; }
     .gate-card { background: var(--bg-soft); border-radius: 6px; padding: 10px 12px; margin-bottom: 8px; border-left: 3px solid var(--border); transition: all 0.2s; }
     .gate-card.active { border-left-width: 3px; background: rgba(255,255,255,0.02); }
-    .gate-name { font-family: var(--mono); font-size: 0.8rem; font-weight: 600; margin-bottom: 4px; }
-    .gate-formula { font-family: var(--mono); font-size: 0.72rem; color: var(--text-mute); margin-bottom: 4px; }
-    .gate-desc { font-size: 0.78rem; color: var(--text-faint); line-height: 1.4; }
+    .gate-name { font-family: var(--sans); font-size: 0.88rem; font-weight: 600; margin-bottom: 4px; }
+    .gate-formula { font-family: var(--sans); font-size: 0.88rem; color: var(--text-mute); margin-bottom: 4px; }
+    .gate-desc { font-size: 0.78rem; color: var(--text-mute); line-height: 1.4; }
     .insight-box { margin-top: 14px; padding: 10px 12px; background: rgba(56, 189, 248, 0.04); border-left: 3px solid #38bdf8; border-radius: 0 6px 6px 0; font-size: 0.82rem; line-height: 1.5; color: var(--text-mute); }
     @media (max-width: 700px) { .main-layout { flex-wrap: wrap; } .panel-left { flex: 1 1 100%; } .panel-right { flex: 1 1 100%; } }
     @media (max-width: 480px) { body { padding: 24px 12px; } h1 { font-size: 1.3rem; } }

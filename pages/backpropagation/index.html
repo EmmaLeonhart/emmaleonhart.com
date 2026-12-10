@@ -33,16 +33,16 @@
     .main-layout { display: flex; gap: 14px; align-items: flex-start; }
     .panel-left { flex: 0 0 200px; background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px; padding: 14px; }
     .panel-right { flex: 1; min-width: 0; background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px; padding: 14px; }
-    .section-label { font-size: 0.65rem; color: var(--text-faint); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 8px; }
+    .section-label { font-size: 0.65rem; color: var(--text-mute); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 8px; }
     .slider-row { display: flex; align-items: center; gap: 6px; margin-bottom: 8px; }
-    .slider-label { font-family: var(--mono); font-size: 0.78rem; color: var(--text); min-width: 20px; }
-    .slider-val { font-family: var(--mono); font-size: 0.78rem; width: 40px; text-align: right; color: #34d399; }
+    .slider-label { font-family: var(--sans); font-size: 0.88rem; color: var(--text); min-width: 20px; }
+    .slider-val { font-family: var(--sans); font-size: 0.88rem; width: 40px; text-align: right; color: #34d399; }
     input[type="range"] { flex: 1; accent-color: var(--accent); height: 4px; }
     .eq-section { background: var(--bg-soft); border-radius: 6px; padding: 10px 14px; margin-bottom: 10px; }
     .eq-title { font-size: 0.75rem; font-weight: 600; margin-bottom: 6px; }
-    .eq-line { font-family: var(--mono); font-size: 0.75rem; color: var(--text-mute); line-height: 1.8; }
+    .eq-line { font-family: var(--sans); font-size: 0.88rem; color: var(--text-mute); line-height: 1.8; }
     .eq-line.important { background: rgba(245, 158, 11, 0.06); padding: 2px 6px; border-radius: 3px; }
-    .val-pos { color: #34d399; } .val-neg { color: #f43f5e; } .val-zero { color: var(--text-faint); }
+    .val-pos { color: #34d399; } .val-neg { color: #f43f5e; } .val-zero { color: var(--text-mute); }
     .grad-val { color: #f59e0b; font-weight: 700; }
     .insight-box { margin-top: 14px; padding: 10px 12px; background: rgba(124, 140, 248, 0.04); border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; font-size: 0.82rem; line-height: 1.5; color: var(--text-mute); }
     @media (max-width: 700px) { .main-layout { flex-wrap: wrap; } .panel-left { flex: 1 1 100%; } .panel-right { flex: 1 1 100%; } }
