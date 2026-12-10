@@ -143,7 +143,7 @@
 
     .back {
       display: inline-flex; align-items: center; gap: 8px;
-      font-family: var(--mono); font-size: 0.78rem; font-weight: 500;
+      font-family: var(--sans); font-size: 0.88rem; font-weight: 500;
       color: var(--text-mute); text-decoration: none; margin-bottom: 40px;
       transition: color 0.2s;
     }
@@ -154,8 +154,8 @@
     .hero { margin-bottom: 52px; }
     .eyebrow {
       display: inline-flex; align-items: center; gap: 9px;
-      font-family: var(--mono); font-size: 0.7rem; font-weight: 500;
-      text-transform: uppercase; letter-spacing: 1.6px;
+      font-family: var(--sans); font-size: 0.88rem; font-weight: 500;
+      text-transform: none; letter-spacing: 0;
       color: var(--accent-bright); margin-bottom: 24px;
       padding: 6px 13px 6px 11px;
       background: rgba(139, 155, 255, 0.06);
@@ -175,9 +175,9 @@
       background: linear-gradient(120deg, #ffffff 0%, #b0bcff 55%, #67e8f9 100%);
       -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
     }
-    h1 .serif { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spacing: -1px; }
+    h1 .serif { font-family: var(--sans); font-style: normal; font-weight: 650; letter-spacing: -0.3px; }
     .lede { font-size: 1.12rem; color: var(--text-mute); line-height: 1.65; max-width: 660px; }
-    .lede em { font-family: var(--serif); font-style: italic; font-size: 1.1em; color: #c8c8e0; }
+    .lede em { font-family: var(--sans); font-style: normal; font-size: 1.1em; color: #c8c8e0; }
 
     .grid { display: grid; gap: 16px; }
     .item {
@@ -196,25 +196,25 @@
     }
     .i-rank {
       position: absolute; top: 20px; right: 24px;
-      font-family: var(--serif); font-style: italic; font-size: 2.1rem;
-      font-weight: 400; color: var(--accent); opacity: 0.28; line-height: 1;
+      font-family: var(--sans); font-style: normal; font-size: 2.1rem;
+      font-weight: 650; color: var(--accent); opacity: 0.28; line-height: 1;
       transition: opacity .3s;
     }
     .item:hover .i-rank { opacity: 0.6; }
     .i-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 10px 12px; margin-bottom: 10px; padding-right: 40px; }
     .i-title {
-      font-family: var(--serif); font-style: italic; font-size: 1.6rem; font-weight: 400;
-      color: var(--text-strong); letter-spacing: -0.5px; line-height: 1.1;
+      font-family: var(--sans); font-style: normal; font-size: 1.6rem; font-weight: 650;
+      color: var(--text-strong); letter-spacing: -0.3px; line-height: 1.1;
     }
     .i-kind {
-      font-family: var(--mono); font-size: 0.62rem; font-weight: 500;
-      text-transform: uppercase; letter-spacing: 1.3px; color: var(--accent);
+      font-family: var(--sans); font-size: 0.88rem; font-weight: 500;
+      text-transform: none; letter-spacing: 0; color: var(--accent);
       padding: 3px 9px; background: var(--accent-soft);
       border: 1px solid rgba(139,155,255,.22); border-radius: 999px; align-self: center;
     }
     .i-desc { font-size: 0.97rem; color: #98a2b8; line-height: 1.7; margin-bottom: 16px; }
     .i-desc strong { color: var(--text-strong); font-weight: 600; }
-    .i-desc em { font-family: var(--serif); font-style: italic; font-size: 1.07em; color: #c0c8d8; }
+    .i-desc em { font-family: var(--sans); font-style: normal; font-size: 1.07em; color: #c0c8d8; }
     .i-desc code {
       font-family: var(--mono); font-size: 0.85em; color: var(--accent-bright);
       background: var(--accent-soft); padding: 1px 6px; border-radius: 4px;
@@ -222,7 +222,7 @@
     }
     .i-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
     .i-links a {
-      font-family: var(--mono); font-size: 0.76rem; font-weight: 500;
+      font-family: var(--sans); font-size: 0.88rem; font-weight: 500;
       color: var(--text-mute); text-decoration: none;
       padding: 6px 12px; border: 1px solid var(--border); border-radius: 8px;
       background: rgba(255,255,255,.012);
@@ -240,7 +240,7 @@
 
     .sig {
       margin-top: 60px; display: flex; align-items: center; gap: 14px;
-      color: var(--text-faint); font-family: var(--mono); font-size: 0.72rem; letter-spacing: 1px;
+      color: var(--text-mute); font-family: var(--sans); font-size: 0.88rem; letter-spacing: 0;
     }
     .sig::before { content: ''; width: 24px; height: 1px; background: var(--border-strong); }
 

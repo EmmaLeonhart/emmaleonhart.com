@@ -19,8 +19,8 @@
 
   --text: #d4d4e0;
   --text-strong: #f0f0f6;
-  --text-mute: #8c8caa;
-  --text-faint: #5d5d78;
+  --text-mute: #a3a3bf;
+  --text-faint: #7a7a98;
 
   --accent: #8b9bff;
   --accent-bright: #b0bcff;
@@ -143,8 +143,8 @@ html[data-theme="light"] .theme-toggle .icon-moon { display: block; }
 /* ---- Signature primitives (use these for true sameness) ----------- */
 .eyebrow {
   display: inline-flex; align-items: center; gap: 9px;
-  font-family: var(--mono); font-size: 0.7rem; font-weight: 500;
-  text-transform: uppercase; letter-spacing: 1.6px;
+  font-family: var(--sans); font-size: 0.88rem; font-weight: 500;
+  text-transform: none; letter-spacing: 0;
   color: var(--accent-bright);
   padding: 6px 13px 6px 11px;
   background: var(--accent-soft);
@@ -188,7 +188,7 @@ html[data-theme="light"] .theme-toggle .icon-moon { display: block; }
 .gh {
   display: inline-flex; align-items: center; gap: 8px;
   color: var(--accent); text-decoration: none;
-  font-family: var(--mono); font-size: 0.8rem; font-weight: 500;
+  font-family: var(--sans); font-size: 0.88rem; font-weight: 500;
   padding: 7px 14px; border-radius: 8px;
   border: 1px solid var(--border-hover); background: var(--accent-soft);
   transition: color 0.2s, border-color 0.2s, background 0.2s;

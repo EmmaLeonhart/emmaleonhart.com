@@ -222,11 +222,11 @@
       display: inline-flex;
       align-items: center;
       gap: 9px;
-      font-family: var(--mono);
-      font-size: 0.7rem;
+      font-family: var(--sans);
+      font-size: 0.88rem;
       font-weight: 500;
-      text-transform: uppercase;
-      letter-spacing: 1.6px;
+      text-transform: none;
+      letter-spacing: 0;
       color: var(--accent-bright);
       margin-bottom: 26px;
       padding: 6px 13px 6px 11px;
@@ -262,10 +262,10 @@
       background-clip: text;
     }
     h1 .serif {
-      font-family: var(--serif);
-      font-style: italic;
-      font-weight: 400;
-      letter-spacing: -1px;
+      font-family: var(--sans);
+      font-style: normal;
+      font-weight: 650;
+      letter-spacing: -0.3px;
     }
 
     .tagline {
@@ -276,9 +276,9 @@
       font-weight: 400;
     }
     .tagline .em {
-      font-family: var(--serif);
-      font-style: italic;
-      font-weight: 400;
+      font-family: var(--sans);
+      font-style: normal;
+      font-weight: 650;
       font-size: 1.22em;
       letter-spacing: -0.3px;
     }
@@ -312,11 +312,11 @@
       display: flex;
       align-items: center;
       gap: 14px;
-      font-family: var(--mono);
-      font-size: 0.72rem;
+      font-family: var(--sans);
+      font-size: 0.88rem;
       font-weight: 500;
-      text-transform: uppercase;
-      letter-spacing: 2px;
+      text-transform: none;
+      letter-spacing: 0;
       color: var(--text-mute);
       margin-bottom: 28px;
     }
@@ -346,12 +346,12 @@
       font-weight: 600;
     }
     .bio em {
-      font-family: var(--serif);
-      font-style: italic;
-      font-weight: 400;
+      font-family: var(--sans);
+      font-style: normal;
+      font-weight: 650;
       font-size: 1.12em;
       color: #c8c8e0;
-      letter-spacing: -0.2px;
+      letter-spacing: -0.3px;
     }
 
     /* === FLAGSHIP === */
@@ -414,21 +414,21 @@
       filter: saturate(0.85);
     }
     .flagship-title {
-      font-family: var(--serif);
-      font-style: italic;
+      font-family: var(--sans);
+      font-style: normal;
       font-size: 2.2rem;
-      font-weight: 400;
+      font-weight: 650;
       color: var(--sutra-bright);
-      letter-spacing: -1px;
+      letter-spacing: -0.3px;
       line-height: 1;
     }
     .flagship-badge {
       margin-left: auto;
-      font-family: var(--mono);
-      font-size: 0.65rem;
+      font-family: var(--sans);
+      font-size: 0.88rem;
       font-weight: 500;
-      text-transform: uppercase;
-      letter-spacing: 1.4px;
+      text-transform: none;
+      letter-spacing: 0;
       color: var(--sutra);
       padding: 4px 11px;
       background: rgba(212, 167, 106, 0.12);
@@ -462,8 +462,8 @@
       border: 1px solid rgba(212, 167, 106, 0.18);
     }
     .flagship-desc em {
-      font-family: var(--serif);
-      font-style: italic;
+      font-family: var(--sans);
+      font-style: normal;
       font-size: 1.1em;
       color: var(--sutra-bright);
     }
@@ -471,8 +471,8 @@
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
-      font-family: var(--mono);
-      font-size: 0.82rem;
+      font-family: var(--sans);
+      font-size: 0.88rem;
       position: relative;
     }
     .flagship-links span {
@@ -542,14 +542,14 @@
       position: absolute;
       top: 22px;
       right: 28px;
-      font-family: var(--serif);
-      font-style: italic;
+      font-family: var(--sans);
+      font-style: normal;
       font-size: 2.4rem;
-      font-weight: 400;
+      font-weight: 650;
       color: var(--r);
       opacity: 0.35;
       line-height: 1;
-      letter-spacing: -1px;
+      letter-spacing: -0.3px;
       transition: opacity 0.3s, transform 0.3s;
     }
     .research:hover .r-num {
@@ -559,22 +559,22 @@
 
     .r-tag {
       display: inline-block;
-      font-family: var(--mono);
-      font-size: 0.66rem;
+      font-family: var(--sans);
+      font-size: 0.88rem;
       font-weight: 500;
-      text-transform: uppercase;
-      letter-spacing: 1.6px;
+      text-transform: none;
+      letter-spacing: 0;
       color: var(--r);
       margin-bottom: 10px;
       position: relative;
     }
     .r-title {
-      font-family: var(--serif);
-      font-style: italic;
+      font-family: var(--sans);
+      font-style: normal;
       font-size: 1.85rem;
-      font-weight: 400;
+      font-weight: 650;
       color: var(--text-strong);
-      letter-spacing: -0.6px;
+      letter-spacing: -0.3px;
       line-height: 1.1;
       margin-bottom: 14px;
       position: relative;
@@ -589,8 +589,8 @@
     }
     .r-desc strong { color: var(--text-strong); font-weight: 600; }
     .r-desc em {
-      font-family: var(--serif);
-      font-style: italic;
+      font-family: var(--sans);
+      font-style: normal;
       font-size: 1.08em;
       color: #c0c8d8;
     }
@@ -601,9 +601,9 @@
       position: relative;
     }
     .r-meta span {
-      font-family: var(--mono);
-      font-size: 0.74rem;
-      color: var(--text-faint);
+      font-family: var(--sans);
+      font-size: 0.88rem;
+      color: var(--text-mute);
       padding: 4px 9px;
       border: 1px solid var(--border);
       border-radius: 999px;
@@ -650,13 +650,13 @@
     .hub:hover::before { opacity: 1; }
     .hub-text { flex: 1; min-width: 0; position: relative; }
     .hub-title {
-      font-family: var(--serif);
-      font-style: italic;
+      font-family: var(--sans);
+      font-style: normal;
       font-size: 1.4rem;
-      font-weight: 400;
+      font-weight: 650;
       color: var(--text-strong);
       margin-bottom: 6px;
-      letter-spacing: -0.4px;
+      letter-spacing: -0.3px;
     }
     .hub-desc {
       font-size: 0.92rem;
@@ -695,10 +695,10 @@
       box-shadow: 0 18px 40px -24px var(--accent-glow);
     }
     .card-title {
-      font-family: var(--serif);
-      font-style: italic;
+      font-family: var(--sans);
+      font-style: normal;
       font-size: 1.3rem;
-      font-weight: 400;
+      font-weight: 650;
       color: var(--text-strong);
       margin-bottom: 8px;
       letter-spacing: -0.3px;
@@ -711,15 +711,15 @@
     }
     .card-tag {
       display: inline-block;
-      font-family: var(--mono);
-      font-size: 0.66rem;
+      font-family: var(--sans);
+      font-size: 0.88rem;
       color: var(--accent);
       background: var(--accent-soft);
       padding: 3px 9px;
       border-radius: 4px;
       margin-right: 4px;
       font-weight: 500;
-      letter-spacing: 0.4px;
+      letter-spacing: 0;
     }
 
     /* === LINKS === Prominent Pewter buttons from /identity.css (.btn) */
@@ -735,10 +735,10 @@
       display: flex;
       align-items: center;
       gap: 14px;
-      color: var(--text-faint);
-      font-family: var(--mono);
-      font-size: 0.72rem;
-      letter-spacing: 1px;
+      color: var(--text-mute);
+      font-family: var(--sans);
+      font-size: 0.88rem;
+      letter-spacing: 0;
     }
     .sig::before {
       content: '';
@@ -788,10 +788,10 @@
       border-bottom: 1px solid var(--border);
     }
     .site-nav .brand {
-      font-family: var(--mono);
-      font-size: 0.82rem;
+      font-family: var(--sans);
+      font-size: 0.88rem;
       font-weight: 600;
-      letter-spacing: 0.3px;
+      letter-spacing: 0;
       color: var(--text-strong);
       text-decoration: none;
       transition: color 0.2s;
@@ -803,8 +803,8 @@
       gap: 6px;
     }
     .site-nav .nav-links a {
-      font-family: var(--mono);
-      font-size: 0.8rem;
+      font-family: var(--sans);
+      font-size: 0.88rem;
       font-weight: 500;
       color: var(--text-mute);
       text-decoration: none;
@@ -827,7 +827,7 @@
     /* Projects hover dropdown */
     .site-nav .nav-links .nav-dd { position: relative; display: inline-flex; align-items: center; }
     .site-nav .nav-links .nav-dd-trigger {
-      font-family: var(--mono); font-size: 0.8rem; font-weight: 500;
+      font-family: var(--sans); font-size: 0.88rem; font-weight: 500;
       color: var(--text-mute); text-decoration: none;
       padding: 7px 13px; border-radius: 8px; border: 1px solid transparent;
       display: inline-flex; align-items: center; gap: 7px;
@@ -859,7 +859,7 @@
       opacity: 1; visibility: visible; transform: translateY(0);
     }
     .site-nav .nav-links .nav-dd-menu a {
-      font-family: var(--mono); font-size: 0.78rem; font-weight: 500;
+      font-family: var(--sans); font-size: 0.88rem; font-weight: 500;
       color: var(--text-mute); text-decoration: none;
       padding: 9px 12px; border-radius: 7px; white-space: nowrap;
       border: 1px solid transparent;
@@ -962,9 +962,9 @@
         background: radial-gradient(circle, rgba(212,167,106,0.42) 0%, transparent 70%);
         animation: drift2 26s ease-in-out infinite alternate;
       }
-      .topaz-aurora .ta-eyebrow { font-family: var(--mono); font-size: .72rem; text-transform: uppercase; letter-spacing: 1.8px; color: #b0bcff; }
+      .topaz-aurora .ta-eyebrow { font-family: var(--sans); font-size: 0.88rem; text-transform: none; letter-spacing: 0; color: #b0bcff; }
       .topaz-aurora .ta-title { display: block; font-size: clamp(2rem, 5vw, 2.9rem); font-weight: 700; letter-spacing: -0.5px; margin: .35em 0 .12em; }
-      .topaz-aurora .ta-tag { display: block; font-style: italic; font-size: 1.45rem; color: #d4a76a; margin-bottom: 16px; }
+      .topaz-aurora .ta-tag { display: block; font-style: normal; font-weight: 600; font-size: 1.35rem; color: #d4a76a; margin-bottom: 16px; }
       .topaz-aurora p { color: #b8c0d8; max-width: 62ch; line-height: 1.6; margin: 0 0 20px; }
       .topaz-aurora .ta-cta { font-family: var(--mono); font-size: .95rem; color: #b0bcff; }
       @media (prefers-reduced-motion: reduce) { .topaz-aurora .ta-glow::before, .topaz-aurora .ta-glow::after { animation: none; } }

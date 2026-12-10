@@ -126,8 +126,8 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      font-family: var(--mono);
-      font-size: 0.78rem;
+      font-family: var(--sans);
+      font-size: 0.88rem;
       font-weight: 500;
       color: var(--text-mute);
       text-decoration: none;
@@ -144,11 +144,11 @@
       display: inline-flex;
       align-items: center;
       gap: 9px;
-      font-family: var(--mono);
-      font-size: 0.7rem;
+      font-family: var(--sans);
+      font-size: 0.88rem;
       font-weight: 500;
-      text-transform: uppercase;
-      letter-spacing: 1.6px;
+      text-transform: none;
+      letter-spacing: 0;
       color: var(--accent-bright);
       margin-bottom: 24px;
       padding: 6px 13px 6px 11px;
@@ -182,10 +182,10 @@
       background-clip: text;
     }
     h1 .serif {
-      font-family: var(--serif);
-      font-style: italic;
-      font-weight: 400;
-      letter-spacing: -1px;
+      font-family: var(--sans);
+      font-style: normal;
+      font-weight: 650;
+      letter-spacing: -0.3px;
     }
     .lede {
       font-size: 1.12rem;
@@ -248,12 +248,12 @@
       margin-bottom: 6px;
     }
     .p-title {
-      font-family: var(--serif);
-      font-style: italic;
+      font-family: var(--sans);
+      font-style: normal;
       font-size: 1.85rem;
-      font-weight: 400;
+      font-weight: 650;
       color: var(--text-strong);
-      letter-spacing: -0.5px;
+      letter-spacing: -0.3px;
       line-height: 1.05;
       text-decoration: none;
     }
@@ -261,11 +261,11 @@
     .project.flag:hover .p-title { color: var(--sutra-bright); }
     .p-scroll { font-size: 1.4rem; filter: saturate(0.85); margin-right: -4px; }
     .p-badge {
-      font-family: var(--mono);
-      font-size: 0.62rem;
+      font-family: var(--sans);
+      font-size: 0.88rem;
       font-weight: 500;
-      text-transform: uppercase;
-      letter-spacing: 1.3px;
+      text-transform: none;
+      letter-spacing: 0;
       color: var(--sutra);
       padding: 3px 10px;
       background: rgba(212, 167, 106, 0.12);
@@ -274,8 +274,8 @@
       align-self: center;
     }
     .p-domain {
-      font-family: var(--mono);
-      font-size: 0.8rem;
+      font-family: var(--sans);
+      font-size: 0.88rem;
       color: var(--accent);
       text-decoration: none;
       margin-bottom: 16px;
@@ -301,8 +301,8 @@
     }
     .p-desc strong { color: var(--text-strong); font-weight: 600; }
     .p-desc em {
-      font-family: var(--serif);
-      font-style: italic;
+      font-family: var(--sans);
+      font-style: normal;
       font-size: 1.08em;
       color: #c0c8d8;
     }
@@ -315,9 +315,9 @@
       margin-top: auto;
     }
     .p-tag {
-      font-family: var(--mono);
-      font-size: 0.72rem;
-      color: var(--text-faint);
+      font-family: var(--sans);
+      font-size: 0.88rem;
+      color: var(--text-mute);
       padding: 4px 9px;
       border: 1px solid var(--border);
       border-radius: 999px;
@@ -334,10 +334,10 @@
       display: flex;
       align-items: center;
       gap: 14px;
-      color: var(--text-faint);
-      font-family: var(--mono);
-      font-size: 0.72rem;
-      letter-spacing: 1px;
+      color: var(--text-mute);
+      font-family: var(--sans);
+      font-size: 0.88rem;
+      letter-spacing: 0;
     }
     .sig::before {
       content: '';
