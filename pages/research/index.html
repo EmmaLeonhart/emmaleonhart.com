@@ -197,8 +197,8 @@
 
     .back {
       display: inline-flex; align-items: center; gap: 8px;
-      font-family: var(--mono); font-size: 0.78rem; font-weight: 500;
-      color: var(--text-mute); text-decoration: none; margin-bottom: 40px;
+      font-family: var(--sans); font-size: 0.95rem; font-weight: 500;
+      color: var(--text); text-decoration: none; margin-bottom: 40px;
       transition: color 0.2s;
     }
     .back::before { content: '\2190'; display: inline-block; transition: transform 0.2s; }
@@ -208,8 +208,7 @@
     .hero { margin-bottom: 52px; }
     .eyebrow {
       display: inline-flex; align-items: center; gap: 9px;
-      font-family: var(--mono); font-size: 0.7rem; font-weight: 500;
-      text-transform: uppercase; letter-spacing: 1.6px;
+      font-family: var(--sans); font-size: 0.9rem; font-weight: 600; text-transform: none; letter-spacing: 0;
       color: var(--accent-bright); margin-bottom: 24px;
       padding: 6px 13px 6px 11px;
       background: rgba(139, 155, 255, 0.06);
@@ -229,9 +228,9 @@
       background: linear-gradient(120deg, #ffffff 0%, #b0bcff 55%, #67e8f9 100%);
       -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
     }
-    h1 .serif { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spacing: -1px; }
-    .lede { font-size: 1.12rem; color: var(--text-mute); line-height: 1.65; max-width: 660px; }
-    .lede em { font-family: var(--serif); font-style: italic; font-size: 1.1em; color: #c8c8e0; }
+    h1 .serif { font-weight: 700; }
+    .lede { font-size: 1.2rem; color: var(--text); line-height: 1.65; max-width: 660px; }
+    .lede em { font-style: normal; font-weight: 600; color: var(--text-strong); }
 
     .grid { display: grid; gap: 16px; }
     .item {
@@ -250,25 +249,25 @@
     }
     .i-rank {
       position: absolute; top: 20px; right: 24px;
-      font-family: var(--serif); font-style: italic; font-size: 2.1rem;
-      font-weight: 400; color: var(--accent); opacity: 0.28; line-height: 1;
+      font-family: var(--sans); font-size: 1.1rem;
+      font-weight: 600; color: var(--accent); opacity: 0.5; line-height: 1;
       transition: opacity .3s;
     }
     .item:hover .i-rank { opacity: 0.6; }
     .i-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 10px 12px; margin-bottom: 10px; padding-right: 40px; }
     .i-title {
-      font-family: var(--serif); font-style: italic; font-size: 1.6rem; font-weight: 400;
-      color: var(--text-strong); letter-spacing: -0.5px; line-height: 1.1;
+      font-family: var(--sans); font-size: 1.35rem; font-weight: 650;
+      color: var(--text-strong); letter-spacing: -0.2px; line-height: 1.3;
     }
     .i-kind {
-      font-family: var(--mono); font-size: 0.62rem; font-weight: 500;
-      text-transform: uppercase; letter-spacing: 1.3px; color: var(--accent);
+      font-family: var(--sans); font-size: 0.85rem; font-weight: 500;
+      color: var(--accent-bright);
       padding: 3px 9px; background: var(--accent-soft);
       border: 1px solid rgba(139,155,255,.22); border-radius: 999px; align-self: center;
     }
-    .i-desc { font-size: 0.97rem; color: #98a2b8; line-height: 1.7; margin-bottom: 16px; }
+    .i-desc { font-size: 1.06rem; color: var(--text); line-height: 1.7; margin-bottom: 16px; }
     .i-desc strong { color: var(--text-strong); font-weight: 600; }
-    .i-desc em { font-family: var(--serif); font-style: italic; font-size: 1.07em; color: #c0c8d8; }
+    .i-desc em { font-style: italic; color: var(--text-strong); }
     .i-desc code {
       font-family: var(--mono); font-size: 0.85em; color: var(--accent-bright);
       background: var(--accent-soft); padding: 1px 6px; border-radius: 4px;
@@ -276,8 +275,8 @@
     }
     .i-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
     .i-links a {
-      font-family: var(--mono); font-size: 0.76rem; font-weight: 500;
-      color: var(--text-mute); text-decoration: none;
+      font-family: var(--sans); font-size: 0.92rem; font-weight: 500;
+      color: var(--text); text-decoration: none;
       padding: 6px 12px; border: 1px solid var(--border); border-radius: 8px;
       background: rgba(255,255,255,.012);
       transition: color .2s, border-color .2s, background .2s;
@@ -287,14 +286,14 @@
 
     .note {
       margin-top: 36px; padding: 20px 24px; border: 1px dashed var(--border-strong);
-      border-radius: 12px; font-size: 0.92rem; color: var(--text-mute); line-height: 1.7;
+      border-radius: 12px; font-size: 1rem; color: var(--text); line-height: 1.7;
     }
     .note a { color: var(--accent); text-decoration: none; }
     .note a:hover { color: var(--accent-bright); }
 
     .sig {
       margin-top: 60px; display: flex; align-items: center; gap: 14px;
-      color: var(--text-faint); font-family: var(--mono); font-size: 0.72rem; letter-spacing: 1px;
+      color: var(--text-mute); font-family: var(--sans); font-size: 0.9rem;
     }
     .sig::before { content: ''; width: 24px; height: 1px; background: var(--border-strong); }
 
@@ -328,8 +327,8 @@
 
     <header class="hero">
       <span class="eyebrow">Research</span>
-      <h1>Research, <span class="serif">in order</span></h1>
-      <p class="lede">My papers first, matching my <a href="https://scholar.google.com/citations?user=kiJ9hGYAAAAJ">Google Scholar</a> profile, newest first. Then the research projects behind them, each linked to its project site and code.</p>
+      <h1>Research</h1>
+      <p class="lede">Papers and research projects on transformer memory, vector-symbolic programming, embedding geometry and AI alignment, newest papers first.</p>
     </header>
 
     <div class="grid">
@@ -353,7 +352,7 @@
           <span class="i-title">Sutra: Tensor-Op RNNs as a Compilation Target for Vector Symbolic Architectures</span>
           <span class="i-kind">Paper &middot; arXiv 2605.20919 &middot; May 2026</span>
         </div>
-        <p class="i-desc">A geometrically compiled language where logical operations over vector spaces are resolved <strong>at compile time</strong> into matrix multiplications. Branches become continuous weighted blends, loops become geometric rotations, and a whole program collapses to straight-line tensor work &mdash; GPU-native and differentiable by construction. The language paper and its NeurIPS&nbsp;2026 supplementary are published alongside the project.</p>
+        <p class="i-desc">A geometrically compiled language where logical operations over vector spaces are resolved <strong>at compile time</strong> into matrix multiplications. Branches become continuous weighted blends, loops become geometric rotations, and a whole program collapses to straight-line tensor work &mdash; GPU-native and differentiable by construction. The language paper is published alongside the project.</p>
         <div class="i-links">
           <a class="primary" href="https://arxiv.org/abs/2605.20919">arXiv</a>
           <a href="https://sutra.topazcomputing.com">sutra.topazcomputing.com</a>
@@ -380,7 +379,7 @@
           <span class="i-title">Latent Space Cartography Applied to Wikidata</span>
           <span class="i-kind">Paper &middot; Claw4S 2026</span>
         </div>
-        <p class="i-desc">Relational displacement analysis on <strong>frozen</strong> text-embedding models, using Wikidata triples as probes. Two results: 30 model-agnostic relational operations that encode as consistent vector displacements, and a silent <code>[UNK]</code> tokenizer defect in mxbai-embed-large where unrelated diacritical strings collapse to cosine 1.0. Paper ID 2604.00648.</p>
+        <p class="i-desc">Relational displacement analysis on <strong>frozen</strong> text-embedding models, using Wikidata triples as probes. It finds 30 model-agnostic relational operations that encode as consistent vector displacements. The same analysis first surfaced the diacritic-collapse defect written up in paper 03.</p>
         <div class="i-links">
           <a class="primary" href="https://www.clawrxiv.io/abs/2604.00648">clawRxiv</a>
           <a href="https://latent-space.emmaleonhart.com">latent-space.emmaleonhart.com</a>
