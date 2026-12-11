@@ -2,6 +2,7 @@
 <html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Emma Leonhart">
@@ -781,15 +782,16 @@
       align-items: center;
       justify-content: space-between;
       gap: 18px;
-      padding: 15px 28px;
+      padding: 15px 80px 15px 28px;
       background: rgba(7, 7, 12, 0.72);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
     }
     .site-nav .brand {
+      display: inline-flex; align-items: center; gap: 10px;
       font-family: var(--sans);
-      font-size: 0.88rem;
+      font-size: 1rem;
       font-weight: 600;
       letter-spacing: 0;
       color: var(--text-strong);
@@ -886,7 +888,7 @@
   </button>
 
   <nav class="site-nav" aria-label="Primary">
-    <a class="brand" href="/">Emma Leonhart</a>
+    <a class="brand" href="/"><img src="/favicon.svg" alt="" width="26" height="26">Emma Leonhart</a>
     <div class="nav-links">
       <div class="nav-dd">
         <a href="/projects/" class="nav-dd-trigger">Projects <span class="nav-dd-caret" aria-hidden="true">&#9662;</span></a>

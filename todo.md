@@ -88,16 +88,12 @@ plan into `queue.md` before touching it.
 - [ ] **`/branding` is the living style guide.** It is the single
   reference for the shared kit (Material GitHub repo widget, compact
   search, light/dark toggle, calmer primary button, aurora glow,
-  emoji card icons, gradient+italic display type, Lacquer palette).
+  emoji card icons, gradient display type, Lacquer palette).
   Iterate it first; roll changes out to the sister sites after Emma
   confirms on `/branding`.
-- [ ] **Revisit: gradient text + italic-serif display treatment.**
-  Emma likes the gradient headline + italic-serif accent (the
-  `Vibe Coding, done properly` hero look) and wants it a consistent
-  identity element — but is unsure others will appreciate it. Keep it
-  in the style guide for now; revisit whether to dial it back / make
-  it opt-in once more of the sites are unified and it can be judged in
-  aggregate. Decision deferred on purpose, not forgotten.
+- [ ] **Italic-serif display type is gone (Emma 2026-12-10: "It's not
+  legible ... the typography stuff is ... not very good").** Headings are
+  upright sans site-wide (cb4b259). The gradient headline stays.
 - [ ] Consider promoting `/branding` to a formal written style guide
   (tokens + do/don't) if the kit stabilises.
 - [ ] **Cosmic background motifs — expand.** Emma loves the rotating
@@ -130,7 +126,6 @@ plan into `queue.md` before touching it.
   remaining long-haul.
 
 ## Site Infrastructure
-- [ ] Add favicon
 - [ ] Add Open Graph images for social sharing
 - [ ] Consider adding a project index/gallery page with thumbnails
 - [ ] Add analytics (privacy-respecting, like Plausible or self-hosted)
@@ -142,7 +137,7 @@ plan into `queue.md` before touching it.
   pole: **Loka needs a shared shell** (per-page static HTML, no
   template — see ROOT CAUSE above). Static sisters adopt the shared
   `.site-nav` + aurora + glyph; Sutra stays MkDocs, steered.
-- [ ] **P4 deferred** — revisit gradient/italic display type; expand
+- [ ] **P4 deferred** — expand
   cosmic background motifs; promote `/branding` to a formal written
   style guide. (`/branding` is the living source of truth meanwhile.)
 
