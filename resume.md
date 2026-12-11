@@ -7,7 +7,7 @@ contact@emmaleonhart.com
 
 ## Summary
 
-Self-taught deep-tech founder building **Topaz Computing**: context management for people running a
+AI researcher and founder building **Topaz Computing**: context management for people running a
 staff team of AI agents, an ERP for agents rather than for humans. Planning, records and issue
 tracking fused into one structured workspace the agents work from. Published the Sutra language
 ([arXiv:2605.20919](https://arxiv.org/abs/2605.20919)) and a working neural-computer OS prototype,
