@@ -11,6 +11,10 @@ import subprocess
 SITE = "https://emmaleonhart.com"
 ROOT = Path(__file__).resolve().parent.parent
 PAGES = ROOT / "pages"
+# Emma's official photo (Emma, 2026-12-17: "this is my official image"), listed
+# in the image sitemap so Google ties it to her pages.
+PORTRAIT = f"{SITE}/emma-leonhart.jpg"
+PORTRAIT_PAGES = {f"{SITE}/": (PORTRAIT,), f"{SITE}/about/": (PORTRAIT,)}
 NOINDEX = re.compile(r'<meta\s+name="robots"\s+content="[^"]*noindex', re.I)
 
 
@@ -37,12 +41,15 @@ def main() -> None:
     entries.append((f"{SITE}/resume.html", last_modified(ROOT / "resume.md")))
 
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
-             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"'
+             ' xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
     for url, mod in entries:
         lines.append("  <url>")
         lines.append(f"    <loc>{url}</loc>")
         if mod:
             lines.append(f"    <lastmod>{mod}</lastmod>")
+        for img in PORTRAIT_PAGES.get(url, ()):
+            lines.append(f"    <image:image><image:loc>{img}</image:loc></image:image>")
         lines.append("  </url>")
     lines.append("</urlset>")
     (PAGES / "sitemap.xml").write_text("\n".join(lines) + "\n", encoding="utf-8")
