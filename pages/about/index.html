@@ -34,6 +34,7 @@
     "@id": "https://emmaleonhart.com/#person",
     "name": "Emma Leonhart",
     "url": "https://emmaleonhart.com/",
+    "image": "https://emmaleonhart.com/emma-leonhart.jpg",
     "description": "AI researcher and founder of Topaz Computing.",
     "jobTitle": "Founder",
     "worksFor": {
@@ -157,6 +158,7 @@
     .back:hover::before { transform: translateX(-3px); }
 
     .hero { margin-bottom: 52px; }
+    .hero .portrait { display: block; width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin: 0 0 24px; border: 1px solid rgba(139,155,255,0.35); box-shadow: 0 8px 32px rgba(0,0,0,0.30); }
     .eyebrow {
       display: inline-flex; align-items: center; gap: 9px;
       font-family: var(--sans); font-size: 0.88rem; font-weight: 500;
@@ -278,6 +280,7 @@
     <a class="back" href="/">Emma Leonhart</a>
 
     <header class="hero">
+      <img class="portrait" src="/emma-leonhart-400.jpg" srcset="/emma-leonhart-400.jpg 1x, /emma-leonhart.jpg 2x" width="120" height="120" alt="Emma Leonhart">
       <span class="eyebrow">About</span>
       <h1>Emma <span class="serif">Leonhart</span></h1>
       <p class="lede">Emma Leonhart is an AI researcher and the founder of Topaz Computing. She is based in Vancouver, British Columbia.</p>

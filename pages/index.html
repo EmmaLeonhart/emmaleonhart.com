@@ -28,6 +28,7 @@
     "@id": "https://emmaleonhart.com/#person",
     "name": "Emma Leonhart",
     "url": "https://emmaleonhart.com/",
+    "image": "https://emmaleonhart.com/emma-leonhart.jpg",
     "description": "AI researcher and founder of Topaz Computing.",
     "jobTitle": "Founder",
     "worksFor": {
@@ -223,6 +224,7 @@
 
     /* === HERO === */
     .hero { margin-bottom: 88px; position: relative; }
+    .hero .portrait { display: block; position: relative; z-index: 1; width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin: 0 0 24px; border: 1px solid rgba(139,155,255,0.35); box-shadow: 0 8px 32px rgba(0,0,0,0.30); }
     .eyebrow {
       display: inline-flex;
       align-items: center;
@@ -938,6 +940,7 @@
         <circle cx="50" cy="50" r="2" fill="#f0f0f6"/>
       </svg>
 
+      <img class="portrait" src="/emma-leonhart-400.jpg" srcset="/emma-leonhart-400.jpg 1x, /emma-leonhart.jpg 2x" width="120" height="120" alt="Emma Leonhart">
       <span class="eyebrow">AI researcher · Topaz Computing</span>
       <h1>Emma <span class="serif">Leonhart</span></h1>
       <p class="tagline">I'm an AI researcher. I build <strong>Topaz Computing</strong>, context management for people running a staff team of AI agents. The rest of this page is my other work: a programming language, a database, some tutorials, a few research projects. Separate things I made, not chapters of one argument.</p>
